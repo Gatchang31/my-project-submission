@@ -1,0 +1,45 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+}
+
+header,
+footer {
+    background: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.profile,
+.details,
+.links {
+    background: #222;
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+.profile img {
+    border-radius: 10px;
+}
+
+button {
+    background: gold;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: gold;
+    margin: 10px;
+}
